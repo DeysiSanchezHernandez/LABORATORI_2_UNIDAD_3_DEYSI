@@ -1,7 +1,7 @@
 //FASE 1: Repositorio y Estructura 
 //Defina una constante productos que sea un arreglo de objetos. Cada objeto debe tener: id, nombre, 
 //precio, categoria y stock.
-//4. Dentro del arreglo de productos agregue al menos 20 objetos. debe empezar desde 0
+//4. Dentro del arreglo de productos agregue al menos 20 objetos. 
 const productos = [
     { id: 0, nombre: "Laptop", precio: 1200, categoria: "Electrónica", stock: 10 },
     { id: 1, nombre: "Teléfono", precio: 800, categoria: "Electrónica", stock: 15 },
@@ -25,4 +25,32 @@ const productos = [
     { id: 20, nombre: "Proyector", precio: 400, categoria: "Electrónica", stock: 5 }  
 
     ];
+//FASE 2: Implementación y Análisis 
+
+//. Use .forEach para mostrar los productos en consola. 
+//o Requisito: Escriba la función primero como una función anónima tradicional y luego como una 
+    
+
+console.log("Productos en inventario:");
+productos.forEach(function(producto) {
+    console.log(
+        `ID: ${producto.id}, Nombre: ${producto.nombre}, Precio: ${producto.precio}, Categoría: ${producto.categoria}, Stock: ${producto.stock}`
+    );
+});
+//función flecha. 
+
+productos.forEach(producto => {
+    console.log(
+        `ID: ${producto.id}, Nombre: ${producto.nombre}, Precio: ${producto.precio}, Categoría: ${producto.categoria}, Stock: ${producto.stock}`
+    );
+});
+
+//o Reflexión: ¿Qué valor devuelve el método .forEach si intentas asignarlo a una variable? 
+
+let resultado = productos.forEach(producto => {console.log(producto.nombre);});
+console.log(resultado);
+
+
+//2. Use .map para crear una lista de "etiquetas" que digan: "PRODUCTO: [nombre] - $[precio]". 
+//o Reflexión: Explique por q
 
