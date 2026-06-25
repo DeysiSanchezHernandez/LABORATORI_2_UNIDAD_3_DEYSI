@@ -31,26 +31,35 @@ const productos = [
 //o Requisito: Escriba la función primero como una función anónima tradicional y luego como una 
     
 
-console.log("Productos en inventario:");
-productos.forEach(function(producto) {
-    console.log(
-        `ID: ${producto.id}, Nombre: ${producto.nombre}, Precio: ${producto.precio}, Categoría: ${producto.categoria}, Stock: ${producto.stock}`
-    );
+productos.forEach(function(producto){
+    console.log(producto);
 });
 //función flecha. 
-
 productos.forEach(producto => {
-    console.log(
-        `ID: ${producto.id}, Nombre: ${producto.nombre}, Precio: ${producto.precio}, Categoría: ${producto.categoria}, Stock: ${producto.stock}`
-    );
+    console.log(producto);
 });
 
 //o Reflexión: ¿Qué valor devuelve el método .forEach si intentas asignarlo a una variable? 
+let resultado = productos.forEach(producto => {
+    console.log(producto.nombre);
+});
 
-let resultado = productos.forEach(producto => {console.log(producto.nombre);});
-console.log(resultado);
+console.log(resultado); 
+
 
 
 //2. Use .map para crear una lista de "etiquetas" que digan: "PRODUCTO: [nombre] - $[precio]". 
 //o Reflexión: Explique por q
 
+const etiquetas = productos.map(producto =>
+    `PRODUCTO: ${producto.nombre} - $${producto.precio}`
+);
+
+console.log(etiquetas);
+
+
+const productosTecnologia = productos.filter(producto =>
+    producto.categoria === "Tecnología" && producto.stock > 0
+);
+
+console.log(productosTecnologia);
