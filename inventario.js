@@ -2,6 +2,7 @@
 //Defina una constante productos que sea un arreglo de objetos. Cada objeto debe tener: id, nombre, 
 //precio, categoria y stock.
 //4. Dentro del arreglo de productos agregue al menos 20 objetos. 
+
 const productos = [
     { id: 1, nombre: "Laptop", precio: 800, categoria: "Tecnología", stock: 10 },
     { id: 2, nombre: "Smartphone", precio: 600, categoria: "Tecnología", stock: 15 },
